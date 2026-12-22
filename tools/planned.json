@@ -1,0 +1,77 @@
+[
+  {
+    "path": "combined/relay_scan_ai",
+    "title": "Route several signals to one analog input through relays",
+    "features": [
+      "relay",
+      "analog-in"
+    ],
+    "tasks": [
+      "switch-signals",
+      "measure-voltage"
+    ],
+    "hardware": [
+      "daq-100",
+      "rly-100"
+    ],
+    "waiting_on": "RLY-100 attached"
+  },
+  {
+    "path": "accessories/ds2431_write_memory",
+    "title": "Write an accessory's DS2431 EEPROM",
+    "features": [
+      "accessories"
+    ],
+    "tasks": [
+      "identify-accessory"
+    ],
+    "hardware": [
+      "daq-100",
+      "pod"
+    ],
+    "waiting_on": "not yet written"
+  },
+  {
+    "path": "device/user_calibration",
+    "title": "Write and remove a user calibration layer",
+    "features": [
+      "device",
+      "calibration"
+    ],
+    "tasks": [
+      "calibrate"
+    ],
+    "hardware": [
+      "daq-100"
+    ],
+    "waiting_on": "not yet written; needs a reference voltage source"
+  },
+  {
+    "path": "analog-out/waveform",
+    "title": "Generate a hardware-timed waveform",
+    "features": [
+      "analog-out"
+    ],
+    "tasks": [
+      "generate-voltage"
+    ],
+    "hardware": [
+      "daq-100"
+    ],
+    "waiting_on": "firmware support"
+  },
+  {
+    "path": "digital-io/frequency_and_pulse_width",
+    "title": "Measure frequency, duty cycle and pulse width",
+    "features": [
+      "digital-io"
+    ],
+    "tasks": [
+      "read-digital"
+    ],
+    "hardware": [
+      "daq-100"
+    ],
+    "waiting_on": "firmware support"
+  }
+]
